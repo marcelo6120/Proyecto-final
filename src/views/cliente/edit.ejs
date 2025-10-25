@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar clientes</title>
+</head>
+<body>
+    <form action="/cliente/<%= cliente.ID_CLIENTE %>?_method=PUT" method="POST">
+        <label>Datos</label>
+        <input type="text" id="dato" name="dato" value="<%= cliente.dato %>" required />
+        <br>
+        <label>Fecha</label>
+        <input type="text" id="fecha" name="fecha" value="<%= cliente.fecha %>" required />
+        <br>
+        <button type="submit">Guardar</button>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carros</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/">Inicio</a>
+            <a href="/productos">Productos</a>
+            <a href="/usuarios">Usuarios</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Lista de Carros</h1>
+        <section class="products">
+            <% carros.forEach(carro => { %>
+                <div class="car-card">
+                    <h2><%= carro.car %> <%= carro.car_model %></h2>
+                    <p>Año: <%= carro.car_model_year %></p>
+                    <p>Color: <%= carro.car_color %></p>
+                    <p>Precio: <%= carro.price %></p>
+                </div>
+            <% }) %>
+        </section>
+    </main>
+</body>
+</html>

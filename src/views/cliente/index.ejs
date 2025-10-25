@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datos de Clientes</title>
+</head>
+<body>
+    <a href="/cliente/create">Crear cliente</a>
+    <h1>Lista de Clientes</h1>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Dato</th>
+                <th>Fecha</th>
+            </tr>
+        </thead>
+<tbody>
+  <% cliente.forEach(cliente => { %>
+    <tr>
+      <td><%= cliente.ID_CLIENTE %></td>
+      <td><%= cliente.dato %></td>
+      <td><%= cliente.fecha %></td>
+      <td><a href="/cliente/<%= cliente.ID_CLIENTE %>">Ver</a></td>
+      <td><a href="/cliente/<%= cliente.ID_CLIENTE %>/edit">Editar</a></td>
+        <form action="/cliente/<%= cliente.ID_CLIENTE %>?_method=DELETE" method="POST">
+        <td><button type="submit" onclick="return confirm('Seguro que deseas eliminarlo?');">Eliminar</button></td>
+        </form>
+    </tr>
+  <% }) %>
+</tbody>
+
+    </table>
+</body>
+</html>

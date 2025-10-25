@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categorías</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <a href="/categorias2/create">Categorias Videos</a>
+    <h1>Categorías 2</h1>
+    <ul>
+        <% categorias.forEach(categoria => { %>
+            <a href="/categorias2/<%= categoria.id %>">
+                <li><%= categoria.nombre %></li>
+            </a> 
+        <% }); %>
+    </ul>
+</body>
+</html>

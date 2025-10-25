@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cliente</title>
+</head>
+<body>
+  <a href="/cliente">MEnu principal</a>
+  <% if(typeof mensaje !== 'undefined') {%>
+      <p style="color: green;"><%= mensaje %></p>
+  <% } %>
+  <h1>Crear datos</h1>
+  <form action="/cliente" method="POST">
+    <label>Datos</label>
+    <input type="text" id="dato" name="dato" required />
+    <br>
+    <label>Fecha</label>
+    <input type="text" id="fecha" name="fecha" required />
+    <br>
+    <button type="submit">Guardar</button>
+  </form>
+</body>
+</html>
